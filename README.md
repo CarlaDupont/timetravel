@@ -401,6 +401,161 @@ Le projet est déployé en ligne avec Vercel.
 
 ---
 
+## Documentation des prompts utilisés
+
+Dans le cadre de ce projet, plusieurs prompts ont été utilisés afin de guider l’intelligence artificielle dans la création des idées, des contenus et de la structure du site.
+
+Les prompts ont principalement servi à générer des idées, améliorer les textes, structurer les fonctionnalités et adapter le projet à une webapp réaliste.
+
+---
+
+### Prompt 1 — Recherche du concept global
+
+**Objectif :** trouver une idée de projet originale autour d’une agence de voyage temporel.
+
+```txt
+Je dois réaliser un projet de webapp autour d’une agence fictive utilisant l’intelligence artificielle générative. 
+Propose-moi un concept original d’agence de voyage temporel, avec une identité forte, des destinations immersives et une expérience utilisateur moderne.
+```
+
+**Résultat obtenu :**
+Ce prompt a permis de définir le concept général de **TimeTravel Agency**, une agence fictive spécialisée dans les voyages à travers différentes époques.
+
+---
+
+### Prompt 2 — Définition des fonctionnalités
+
+**Objectif :** identifier les fonctionnalités principales à intégrer dans la webapp.
+
+```txt
+Définis les fonctionnalités clés d’une webapp pour une agence de voyage temporel. 
+Le site doit contenir une page d’accueil, une présentation de l’agence, des destinations, un assistant de recommandation et un formulaire de réservation.
+```
+
+**Résultat obtenu :**
+Ce prompt a permis de structurer les principales sections du site : accueil, présentation, galerie de destinations, questionnaire interactif et formulaire de réservation.
+
+---
+
+### Prompt 3 — Création des destinations temporelles
+
+**Objectif :** imaginer plusieurs destinations correspondant à différentes époques.
+
+```txt
+Imagine trois destinations pour une agence de voyage temporel. 
+Chaque destination doit avoir un nom, une époque, une ambiance, une description courte et des activités proposées.
+```
+
+**Résultat obtenu :**
+Ce prompt a permis de créer des destinations fictives avec une identité propre, afin de rendre le site plus immersif et cohérent.
+
+---
+
+### Prompt 4 — Rédaction des contenus du site
+
+**Objectif :** générer les textes de présentation du site.
+
+```txt
+Rédige les textes d’un site web pour une agence fictive appelée TimeTravel Agency. 
+Le ton doit être immersif, moderne, premium et adapté à une expérience de voyage temporel.
+```
+
+**Résultat obtenu :**
+Ce prompt a aidé à rédiger les textes de présentation de l’agence, les accroches marketing et les descriptions générales du projet.
+
+---
+
+### Prompt 5 — Création du questionnaire interactif
+
+**Objectif :** créer un assistant simple sous forme de questionnaire.
+
+```txt
+Crée un questionnaire interactif pour conseiller une destination temporelle à un utilisateur. 
+Les questions doivent porter sur l’ambiance recherchée, le niveau d’aventure, l’époque préférée et le style de voyage.
+```
+
+**Résultat obtenu :**
+Ce prompt a permis de concevoir la logique de l’assistant de recommandation.
+La fonctionnalité finale n’est pas un chatbot conversationnel complet, mais un questionnaire qui oriente l’utilisateur vers une destination selon ses réponses.
+
+---
+
+### Prompt 6 — Correction de la description de l’assistant
+
+**Objectif :** adapter la description du projet à la fonctionnalité réellement réalisée.
+
+```txt
+L’assistant IA de mon site est en réalité un questionnaire interactif et non un vrai chatbot. 
+Aide-moi à reformuler cette partie pour que la documentation soit honnête et cohérente avec ce que j’ai développé.
+```
+
+**Résultat obtenu :**
+Ce prompt a permis de clarifier la documentation du projet en expliquant que l’assistant est un système de questions/réponses, et non un chatbot complet.
+
+---
+
+### Prompt 7 — Aide à la structure du README
+
+**Objectif :** rédiger une documentation complète pour le projet.
+
+```txt
+Génère un README complet pour mon projet TimeTravel Agency. 
+Explique le concept, les fonctionnalités, la stack technique, la démarche IA, les difficultés rencontrées, le déploiement GitHub/Vercel et les améliorations possibles.
+```
+
+**Résultat obtenu :**
+Ce prompt a permis de structurer le README du projet de manière claire et professionnelle.
+
+---
+
+### Prompt 8 — Documentation de la démarche IA
+
+**Objectif :** expliquer précisément comment l’IA a été utilisée dans le projet.
+
+```txt
+Explique dans mon README que j’ai utilisé ChatGPT pour générer le contenu, trouver les idées, structurer le projet et m’aider à créer une webapp avec les technologies utilisées.
+```
+
+**Résultat obtenu :**
+Ce prompt a permis d’ajouter une partie dédiée à la démarche IA, en expliquant le rôle de ChatGPT dans la création du projet.
+
+---
+
+### Prompt 9 — Déploiement du projet
+
+**Objectif :** comprendre comment rendre le projet public et le déployer.
+
+```txt
+Comment changer mon repository GitHub de privé à public et comment le déployer ensuite sur Vercel ?
+```
+
+**Résultat obtenu :**
+Ce prompt a permis de comprendre les étapes nécessaires pour rendre le repository public, puis connecter le projet à Vercel afin d’obtenir un site en ligne.
+
+---
+
+## Analyse de l’utilisation des prompts
+
+Les prompts ont été utilisés comme un outil de travail tout au long du projet.
+Ils ont permis de gagner du temps sur la recherche d’idées, la rédaction et la structuration du projet.
+
+L’intelligence artificielle n’a pas remplacé la réalisation du site, mais elle a servi d’aide à la conception.
+Le développement technique a ensuite été réalisé avec les technologies choisies : **HTML**, **CSS** et **JavaScript**.
+
+Les prompts ont donc joué un rôle important dans :
+
+* La génération du concept
+* La création des destinations
+* La rédaction des contenus
+* La structuration de l’expérience utilisateur
+* La clarification du questionnaire interactif
+* La rédaction de la documentation
+* L’accompagnement au déploiement
+
+Cette démarche montre comment l’intelligence artificielle peut accompagner un projet web, de l’idéation jusqu’à la mise en ligne.
+
+---
+
 ## Conclusion
 
 TimeTravel Agency est un projet créatif qui combine développement web et intelligence artificielle générative.
